@@ -1,0 +1,10 @@
+Qual a função do campo dado?
+Armazenar o valor inteiro correspondente ao elemento da lista.
+
+Qual a função do ponteiro proximo?
+Armazenar o endereço do próximo nó. O último nó possui o ponteiro NULL.
+  
+Por que o ponteiro é do tipo struct No *?
+Porque ele aponta para outra estrutura do mesmo tipo, permitindo encadear os nós sem armazenar uma estrutura inteira dentro de outra.
+
+Exemplo: 10 → 20 → 30 → NULL.
